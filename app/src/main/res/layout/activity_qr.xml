@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/pay_bg" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal" android:padding="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/qr_title" android:textColor="@color/pay_dark" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:id="@+id/textQrPhone" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textColor="@color/pay_gray" android:textSize="16sp" />
+        <TextView android:id="@+id/textQrCountdown" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:textColor="@color/pay_primary" android:textStyle="bold" android:textSize="15sp" />
+        <ImageView android:id="@+id/imageQr" android:layout_width="260dp" android:layout_height="260dp"
+            android:layout_marginTop="24dp" android:background="@color/white" android:padding="8dp"
+            android:contentDescription="@string/qr_title" />
+        <Button android:id="@+id/btnScanQr" style="@style/PayButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="@string/scan_qr" />
+        <Button android:id="@+id/btnQrBack" style="@style/PayButton.Outline" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/back" />
+        <TextView android:id="@+id/textQrNote" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:gravity="center" android:text="@string/qr_security_note"
+            android:textColor="@color/pay_gray" android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>
